@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fareluna Nazwa Hafeiz - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== TOP NAV ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner">
+      <a href="#hero" class="nav-logo">Faye<span>luna</span></a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#experience" class="nav-link" id="nav-experience">Experience</a>
+        <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+        <a href="#education" class="nav-link" id="nav-education">Education</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#education" class="mobile-link">Education</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero">
+      <p class="hero-greeting">Greetings! This is</p>
+      <h1 class="hero-name">Fareluna Nazwa Hafeiz</h1>
+      <h2 class="hero-role">Informatics Engineering Student & MC</h2>
+      <p class="hero-desc">
+        Crafting functional software systems, designing
+        clean interfaces, and hosting engaging public speaking events.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Get in touch</a>
+        <a href="#projects" class="btn-ghost">See my work</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/fareluna" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+            </path>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/fareluna" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+        <a href="mailto:farelunahafeiz@gmail.com" class="social-link" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="https://wa.me/6285142328517" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="WhatsApp">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+            </path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <h2 class="section-label">About</h2>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="profile-frame">
+            <img src="pic.jpg" alt="Fareluna Nazwa Hafeiz" class="profile-img">
+          </div>
+          <div class="biodata-card">
+            <h3>Biodata</h3>
+            <ul>
+              <li><strong>Full Name:</strong> Fareluna Nazwa Hafeiz</li>
+              <li><strong>Email:</strong> farelunahafeiz@gmail.com</li>
+              <li><strong>Phone:</strong> +62 851-4232-8517</li>
+            </ul>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I am an <span class="hl">Informatics Engineering</span> student at the University of Lampung with a keen
+              interest in technology, system development, and UI/UX interface design.
+            </p>
+            <p>
+              Driven by a strong willingness to continuously learn and grow, I balance my technical pursuits with active
+              organizational work. I thrive in collaborative settings where communication, leadership, and proactive
+              problem-solving are valued.
+            </p>
+            <p>
+              In addition to writing code, I have experience as a <span class="hl">Master of Ceremony
+                (MC)</span> since High School, which has developed my public speaking, adaptability, and
+              presentation skills.
+            </p>
+          </div>
+          <div class="skills-block">
+            <div class="skills-group">
+              <h3 class="skills-label">Languages & Hard Skills</h3>
+              <div class="tags">
+                <span class="tag">C++</span>
+                <span class="tag">PHP</span>
+                <span class="tag">Python</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML & CSS</span>
+                <span class="tag">UI/UX Design</span>
+                <span class="tag">Software Development</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <h3 class="skills-label">Soft Skills & Communication</h3>
+              <div class="tags">
+                <span class="tag accent">Public Speaking</span>
+                <span class="tag accent">Master of Ceremony (MC)</span>
+                <span class="tag accent">Event Management</span>
+                <span class="tag accent">Teamwork & Leadership</span>
+                <span class="tag accent">Indonesian (Native)</span>
+                <span class="tag accent">English (Intermediate)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section">
+      <h2 class="section-label">Experience</h2>
+      <div class="card-list">
+
+        <div class="card">
+          <span class="card-date">2025 — Present</span>
+          <div class="card-body">
+            <h3 class="card-title">Executive Secretary &amp; MC</h3>
+            <p class="card-org">Himpunan Mahasiswa Teknik Elektro (Himatro) Universitas Lampung</p>
+            <ul class="card-desc">
+              <li><strong>Executive Secretary (Forum Silaturahmi Mahasiswa | 2025):</strong> Managed administration,
+                documentation, and meeting schedules for organizational activities, and coordinated communication with
+                committee members.</li>
+              <li><strong>Master of Ceremony (Electrical Engineering in Action | 2025):</strong> Hosted event sessions
+                to ensure activities ran smoothly, professionally, and maintained strong audience engagement.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-date">2021 — 2023</span>
+          <div class="card-body">
+            <h3 class="card-title">Coordinator &amp; Event Lead</h3>
+            <p class="card-org">Student Council of SMAN 2 Bandar Lampung</p>
+            <ul class="card-desc">
+              <li><strong>Coordinator (Communication and Foreign Language Section | 2022 - 2023):</strong> Spearheaded
+                internal and external communications and language programs.</li>
+              <li><strong>Event Coordinator (Smanda Olympic | 2023):</strong> Structured, scheduled, and managed
+                operations for a major inter-school championship event.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <h2 class="section-label">Projects</h2>
+      <div class="card-list">
+
+        <a href="https://github.com/fareluna/MorseCode-project" target="_blank" rel="noopener noreferrer"
+          class="card card-link">
+          <span class="card-date">2026</span>
+          <div class="card-body">
+            <h3 class="card-title card-title--link">
+              MorseCode-project
+              <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </h3>
+            <p class="card-org">Interactive Morse Code Translator</p>
+            <ul class="card-desc">
+              <li>Developed a lightweight, interactive web translator that converts english text into Morse Code
+                characters in real time.</li>
+              <li>Designed a clean, responsive layout focusing on simple user experience and input handling.</li>
+            </ul>
+            <div class="tags" style="margin-top: 1rem;">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://github.com/fareluna/new-kereta" target="_blank" rel="noopener noreferrer"
+          class="card card-link">
+          <span class="card-date">2026</span>
+          <div class="card-body">
+            <h3 class="card-title card-title--link">
+              new-kereta
+              <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </h3>
+            <p class="card-org">Train Ticketing Web Application</p>
+            <ul class="card-desc">
+              <li>Contributed to a backend train portal managing routing, database linkages, and booking workflows.</li>
+              <li>Implemented SQL operations to query schedule details and process ticketing forms.</li>
+            </ul>
+            <div class="tags" style="margin-top: 1rem;">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">HTML</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://github.com/fareluna/Pengolahan-Citra" target="_blank" rel="noopener noreferrer"
+          class="card card-link">
+          <span class="card-date">2025</span>
+          <div class="card-body">
+            <h3 class="card-title card-title--link">
+              Pengolahan-Citra
+              <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </h3>
+            <p class="card-org">Digital Image Processing Project</p>
+            <ul class="card-desc">
+              <li>Wrote Python scripts implementing filters, edge detection, and histogram adjustments for digital image
+                files.</li>
+              <li>Analyzed color spaces and applied image matrices to process data.</li>
+            </ul>
+            <div class="tags" style="margin-top: 1rem;">
+              <span class="tag">Python</span>
+              <span class="tag">Image Processing</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://github.com/fareluna?tab=repositories" target="_blank" rel="noopener noreferrer"
+          class="card card-link">
+          <span class="card-date">2025</span>
+          <div class="card-body">
+            <h3 class="card-title card-title--link">
+              TugasAkhir (C++ Algorithms)
+              <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </h3>
+            <p class="card-org">Data Structures & Programming Projects</p>
+            <ul class="card-desc">
+              <li>Engineered console applications solving graph traversal, sorting algorithms, and memory allocations in
+                C++.</li>
+              <li>Wrote clean object-oriented programs to process academic datasets and custom user menus.</li>
+            </ul>
+            <div class="tags" style="margin-top: 1rem;">
+              <span class="tag">C++</span>
+              <span class="tag">Data Structures</span>
+              <span class="tag">Algorithms</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="section">
+      <h2 class="section-label">Education</h2>
+      <div class="card-list">
+
+        <div class="card">
+          <span class="card-date">2024 — Present</span>
+          <div class="card-body">
+            <h3 class="card-title">Universitas Lampung</h3>
+            <p class="card-org">Informatics Engineering Undergraduate &mdash; GPA: 3.89 / 4.00</p>
+            <p class="card-note">Relevant coursework: Algorithms and Programming, Data Structures, Database Systems,
+              Human-Computer Interaction, Software Engineering, and Basic Computer Network.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-date">2021 — 2024</span>
+          <div class="card-body">
+            <h3 class="card-title">SMA Negeri 2 Bandar Lampung</h3>
+            <p class="card-org">High School Graduate &mdash; Mathematics and Science (MIPA)</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section--contact">
+      <h2 class="section-label">Contact</h2>
+      <div class="contact-inner">
+        <p class="contact-heading">Let's work together.</p>
+        <p class="contact-sub">
+          Have a project, organizational opportunity, or want to host an event? Feel free to reach out using the buttons
+          below!
+        </p>
+        <div class="contact-buttons">
+          <a href="mailto:farelunahafeiz@gmail.com" class="btn-primary">
+            Send Email
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="https://wa.me/6285142328517" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+            Chat WhatsApp
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+              </path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Faye<span>luna</span>. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
